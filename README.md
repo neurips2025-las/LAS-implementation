@@ -16,7 +16,7 @@ Gwangju Institute of Science and Technology (GIST)
 
 </div>
 
-### abstract 
+### Abstract 
 Recently, physics-informed neural networks (PINNs) have gained attention in the scientific community for their potential to solve partial differential equations (PDEs). 
 However, they face challenges related to resource efficiency and slow convergence. 
 Adaptive sampling methods, which prioritize collocation points with high residuals, improve both efficiency and accuracy.
@@ -24,3 +24,14 @@ However, these methods often neglect points with medium or low residuals, which 
 In this paper, we investigate this limitation and show that high residual-based approaches require stricter learning rate bounds to ensure stability. 
 To address this, we propose a Langevin dynamics-based Adaptive Sampling (LAS) framework that is robust to various learning rates and model complexities. 
 Our experiments demonstrate that the proposed method outperforms existing approaches in terms of relative $L^{2}$ error, and stability across a range of enviroments, including high-dimensional PDEs where Monte Carlo integration-based methods typically suffer from instability.
+
+### Citation
+If you find this repository useful, please consider citing our paper.
+```bibtex
+@inproceedings{jeong2025mitigating,
+  title={Mitigating Instability in High Residual Adaptive Sampling for PINNs via Langevin Dynamics},
+  author={Jeong, Minseok and Seo, Giup and Hwang, Euiseok},
+  booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},
+  year={2025}
+}
+```
