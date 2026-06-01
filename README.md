@@ -28,6 +28,9 @@ Our experiments demonstrate that the proposed method outperforms existing approa
 ### Sampling comparison
 <img width="1500" height="400" alt="three_sampling_methods_langevin" src="https://github.com/user-attachments/assets/9a24daa9-fa19-46e8-a268-070b49902353" />
 
+<img width="1500" height="400" alt="sampling_comparison_bad_mci_landscape" src="https://github.com/user-attachments/assets/4331a51e-64db-4863-a881-3083c009c181" />
+
+
 
 
 ### Citation
