@@ -25,6 +25,11 @@ In this paper, we investigate this limitation and show that high residual-based 
 To address this, we propose a Langevin dynamics-based Adaptive Sampling (LAS) framework that is robust to various learning rates and model complexities. 
 Our experiments demonstrate that the proposed method outperforms existing approaches in terms of relative $L^{2}$ error, and stability across a range of enviroments, including high-dimensional PDEs where Monte Carlo integration-based methods typically suffer from instability.
 
+### Sampling comparison
+<img width="1500" height="400" alt="three_sampling_methods_langevin" src="https://github.com/user-attachments/assets/1ed20450-88f4-4f17-9f05-d6adde0c6735" />
+
+
+
 ### Citation
 If you find this repository useful, please consider citing our paper.
 ```bibtex
