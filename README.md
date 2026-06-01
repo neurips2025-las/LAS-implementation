@@ -26,7 +26,7 @@ To address this, we propose a Langevin dynamics-based Adaptive Sampling (LAS) fr
 Our experiments demonstrate that the proposed method outperforms existing approaches in terms of relative $L^{2}$ error, and stability across a range of enviroments, including high-dimensional PDEs where Monte Carlo integration-based methods typically suffer from instability.
 
 ### Sampling comparison
-<img width="1500" height="400" alt="three_sampling_methods_langevin" src="https://github.com/user-attachments/assets/1ed20450-88f4-4f17-9f05-d6adde0c6735" />
+<img width="1500" height="400" alt="three_sampling_methods_langevin" src="https://github.com/user-attachments/assets/9a24daa9-fa19-46e8-a268-070b49902353" />
 
 
 
